@@ -1,0 +1,10 @@
+{
+    "name" : "AKanksha" ,
+    "age" : 19 , 
+    "city" : "kolhapur" , 
+    "course" : ["CPP" , "DSA"] ,
+    "address" : {
+        "area" : "nimblak" , 
+        "pin" : 416312 
+    }
+}

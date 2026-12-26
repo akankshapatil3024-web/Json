@@ -1,0 +1,17 @@
+{
+    "name" : "Akanksha" , 
+    "name_des" : "above gives name" , 
+    "cgpa" : 9.02 , 
+    "cgpa_des" : "above gives cgpa" , 
+    "mobile" : null , 
+    "mobile_des" : "it means mobile no is not provided" , 
+    "above18" : true , 
+    "above18_des" : "gives boolean value" , 
+    "clg" : {
+        "name" : "DYP" , 
+        "city" : "kolhapur"
+    } ,
+    "clg_des" : "obiject of clg" , 
+    "shoppingitems" : ["milk" , "chocolate" , "banana"] ,
+    "shopping_des" : "gives array means list of things"
+}

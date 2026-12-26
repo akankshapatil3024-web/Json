@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>
+       Accessing the nested object using DOT (.)
+    </h1>
+    <div Id = "Myid">
+
+    </div>
+    <script>
+      var obj = {
+        "name " : "Ak" ,
+        "age" : 20 , 
+        "branch" : "CSE" ,
+        "courses" : {
+            "course1" : "HTML" ,
+            "course2" : "CSS" , 
+            "course3" : "JS" 
+        }
+      }
+
+      c1 = obj.courses["course1"];
+      c2 = obj.courses["course2"];
+      c3 = obj.courses["course3"];
+document.getElementById("Myid").innerHTML = "Course1 :" +c1+"<br/>Course2 :" +c2+ "<br/>Course3 :" +c3 ;
+    </script>
+</body>
+</html>

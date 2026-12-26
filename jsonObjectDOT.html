@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" >
+        <meta name = "viewport" content = "width=device-width" , initial - scale = "1.0">
+        <title>
+            JSON
+        </title>
+    </head>
+    <body>
+        <h1>
+            Accessing object using dot (.)
+        </h1>
+        <div id = "Myid">
+
+        </div>
+        <script>
+             var obj = {"name" : "Ak" , "mobile" : 9876543210 , "city" : "kolhapur"} ; 
+             var Name = obj.name ; 
+             var Mobile = obj.mobile ; 
+             var City = obj.city ; 
+
+             document.getElementById("Myid").innerHTML = "Name :" + Name + "<br/>Mobile :" +Mobile+"<br/>City :" + City ;
+        </script>
+    </body>
+</html>
